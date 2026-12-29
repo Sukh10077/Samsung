@@ -1166,4 +1166,360 @@ https://amg01605-ndtv-amg01605c3-lg-in-2754.playouts.now.amagi.tv/playlist/amg01
 #EXTINF:-1 group-title="LG Tv International News" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/ZEE/WION/200x-400-px-landscape-wion.jpg" ,Zee Wion
 https://amg02481-amg02481c1-lg-in-5173.playouts.now.amagi.tv/playlist/amg02481-indiadotcomdigitalprivatelimitedfast-wion-lgin/playlist.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 pliv/07 Safari/537.36
 #EXTINF:-1 group-title="LG Tv International News" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Euronews/euronews_logo_resized_400x200_updated.png" ,Euro News
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/7b2299617ffb0ff6eb433f6fc629e18b.webp" tvg-id="66150" , News18 India
+https://mix.drmlive.net/mix/xiaomi-66150.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/da862ba49b3add17f4ad8b739bc895e6.webp" tvg-id="66149" , Aajtak
+https://mix.drmlive.net/mix/xiaomi-66149.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/4531e5ec5d48a2bc3a4eed54d93a58b8.webp" tvg-id="65760" , India TV
+https://mix.drmlive.net/mix/xiaomi-65760.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/a062f4db327aea7419e5cb921d2550dd.webp" tvg-id="65773" , ABP News
+https://mix.drmlive.net/mix/xiaomi-65773.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/dab03ec8a8d53959464fb049ba255238.webp" tvg-id="65862" , TV9 Bharatvarsh
+https://mix.drmlive.net/mix/xiaomi-65862.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/820162a91fca164ba8fbffbc814163b9.webp" tvg-id="65767" , Zee News
+https://mix.drmlive.net/mix/xiaomi-65767.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/48bb2e7f13cc08f0a9055d48d70190ce.webp" tvg-id="66546" , RepublicBharat
+https://mix.drmlive.net/mix/xiaomi-66546.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d9a74cd523bf9a43f7ad0cb3c0880cce.webp" tvg-id="66584" , Times Now Navbharat
+https://mix.drmlive.net/mix/xiaomi-66584.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/b8fdabd939909b2a9951a499e12ce6fd.webp" tvg-id="66148" , Good News Today
+https://mix.drmlive.net/mix/xiaomi-66148.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/433f7111cc83418e603354a601103771.webp" tvg-id="65768" , Zee Business
+https://mix.drmlive.net/mix/xiaomi-65768.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/9e81cb907d13471b463b1874b36fd2a7.webp" tvg-id="66609" , R Business
+https://mix.drmlive.net/mix/xiaomi-66609.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/f1e7098e22f22044d25f8e473499b8ee.webp" tvg-id="66595" , FirstPost
+https://mix.drmlive.net/mix/xiaomi-66595.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/a7c74ce064861dc6c0c3bf5a93263aa2.webp" tvg-id="66565" , OTV
+https://mix.drmlive.net/mix/xiaomi-66565.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/2144c2c3f35333e28ef18e64b06420b2.webp" tvg-id="66535" , Zee Madhya pradesh Chhattisgarh
+https://mix.drmlive.net/mix/xiaomi-66535.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f03c48ec9f1a5f31d279f74c926631ca.webp" tvg-id="66532" , Zee Salaam
+https://mix.drmlive.net/mix/xiaomi-66532.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d2cb88739a8805ac2d1bd2d7bc6911d8.webp" tvg-id="66534" , Zee Punjab Haryana Himachal
+https://mix.drmlive.net/mix/xiaomi-66534.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/a2ded110b920d5e3da1e81068de66e5b.webp" tvg-id="66586" , DW
+https://mix.drmlive.net/mix/xiaomi-66586.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/8065faa8948f708ed3662373110a8a40.webp" tvg-id="66529" , Zee Rajasthan
+https://mix.drmlive.net/mix/xiaomi-66529.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/454ebfee4ec8ebdf9eb13231734d5ec1.webp" tvg-id="66536" , Zee Bharat
+https://mix.drmlive.net/mix/xiaomi-66536.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/e64b5c995623433f2416cf4c948449a6.webp" tvg-id="66533" , Zee UPUK
+https://mix.drmlive.net/mix/xiaomi-66533.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/bcad532e51ac0de3a05b15d9f4cbb023.webp" tvg-id="66537" , Zee DNH
+https://mix.drmlive.net/mix/xiaomi-66537.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/e23907946b17902084f00dec9d857f21.webp" tvg-id="66531" , ZEE Telugu
+https://mix.drmlive.net/mix/xiaomi-66531.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/2eb758c70d656e64e1c244f18c942a58.webp" tvg-id="66530" , Zee Kannada
+https://mix.drmlive.net/mix/xiaomi-66530.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/c716c9bc0a47465d4137a03f11763b76.webp" tvg-id="66543" , R Bangla
+https://mix.drmlive.net/mix/xiaomi-66543.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/e51656dbc9933597a8ad4d1aea0fcf4a.webp" tvg-id="66544" , RepublicTV
+https://mix.drmlive.net/mix/xiaomi-66544.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/54f235d6756874b3a273edf5ad499d59.webp" tvg-id="66545" , R Kannada
+https://mix.drmlive.net/mix/xiaomi-66545.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/85b1b07746dcf550367ad275804e546c.webp" tvg-id="66270" , India TV Speed News
+https://mix.drmlive.net/mix/xiaomi-66270.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/6b0831a5d338053f33c6234e18adf20d.webp" tvg-id="66177" , CNBC TV18
+https://mix.drmlive.net/mix/xiaomi-66177.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/0131de6901f700580f09ad5cffb1c60e.webp" tvg-id="66147" , India Today
+https://mix.drmlive.net/mix/xiaomi-66147.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/818250a31e244d4df1bdcd73de4886dc.webp" tvg-id="65871" , NDTV
+https://mix.drmlive.net/mix/xiaomi-65871.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/457188c07da913079c108af13fbbfae6.webp" tvg-id="66152" , CNN NEWS18
+https://mix.drmlive.net/mix/xiaomi-66152.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/96cc48e9a228bcd4bfe61bfdcbbad98f.webp" tvg-id="66151" , CNBC Awaaz
+https://mix.drmlive.net/mix/xiaomi-66151.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/27e41598f0856e231d42569d83669399.webp" tvg-id="65878" , NDTV Profit
+https://mix.drmlive.net/mix/xiaomi-65878.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/b04cdaf0d9b08217473e67523536dbac.webp" tvg-id="65863" , News9 Live
+https://mix.drmlive.net/mix/xiaomi-65863.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/665ab55eb629a47ee03b2abcef8b0cec.webp" tvg-id="65771" , Zee Wion
+https://mix.drmlive.net/mix/xiaomi-65771.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/8fb722f0607942bf0637a72dd53bf361.webp" tvg-id="65538" , Bloomberg TV+
+https://mix.drmlive.net/mix/xiaomi-65538.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/aa4ccbd7892b29861bdea1944dd82efa.webp" tvg-id="66427" , News24 MP Chhattisgarh
+https://mix.drmlive.net/mix/xiaomi-66427.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/b130ade6f610da5a0833f374e89d221a.webp" tvg-id="65659" , Euronews English
+https://mix.drmlive.net/mix/xiaomi-65659.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/1dcd6788b6df6f27e17c1f4a0dfdec99.webp" tvg-id="65742" , OneAmericaNewsChannel
+https://mix.drmlive.net/mix/xiaomi-65742.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/fedede66a681c7679dd1c56224267277.webp" tvg-id="65660" , Africanews
+https://mix.drmlive.net/mix/xiaomi-65660.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/4ad29a4df03d651fa3d6ce7bf6d2411a.webp" tvg-id="65748" , Beond TV
+https://mix.drmlive.net/mix/xiaomi-65748.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/bb63eb5d4029a5bb1590c731bcd9d68b.webp" tvg-id="66310" , News24
+https://mix.drmlive.net/mix/xiaomi-66310.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/522c4867270716c9236154505408989d.webp" tvg-id="66309" , E24
+https://mix.drmlive.net/mix/xiaomi-66309.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/e90e4a7a569c5b58056c931ea2de2410.webp" tvg-id="66397" , NW18 Kerala
+https://mix.drmlive.net/mix/xiaomi-66397.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/7ef13063231df99c9f709a2ba6056ad0.webp" tvg-id="66415" , News18 Marathi
+https://mix.drmlive.net/mix/xiaomi-66415.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/c0a17b9a9f3086111efbd367e0ee67a0.webp" tvg-id="66398" , NW18 Bihar JH
+https://mix.drmlive.net/mix/xiaomi-66398.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/e784459d0e9a3e16441e6f64bc879bc6.webp" tvg-id="66424" , News18 Kannada
+https://mix.drmlive.net/mix/xiaomi-66424.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/e018c04c00b35aca240b85a9b53b1f2b.webp" tvg-id="66316" , Malaimurasu Seithikal
+https://mix.drmlive.net/mix/xiaomi-66316.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/373df4aafb640d43783af3851d1deb5c.webp" tvg-id="65777" , ABP Asmita
+https://mix.drmlive.net/mix/xiaomi-65777.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/a408173bea72e5f6cf2261bfb5b8588e.webp" tvg-id="65775" , ABP Majha
+https://mix.drmlive.net/mix/xiaomi-65775.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/85147ed77eac64d69d82e850dca45c3e.webp" tvg-id="65776" , ABP Ananda
+https://mix.drmlive.net/mix/xiaomi-65776.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/44130420dfe4498a66856cf1f46b782b.webp" tvg-id="65769" , Zee 24 Ghanta
+https://mix.drmlive.net/mix/xiaomi-65769.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/bf83701d258941ff3c079c01fcb15f65.webp" tvg-id="65770" , Zee 24 Taas
+https://mix.drmlive.net/mix/xiaomi-65770.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/72c7233b0d52ee9d09d267f59b74e934.webp" tvg-id="65772" , Zee Kalak
+https://mix.drmlive.net/mix/xiaomi-65772.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/7cab6adc084aba0298a1dc4e6b119902.webp" tvg-id="65840" , Zee Bihar
+https://mix.drmlive.net/mix/xiaomi-65840.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/6bc9bc4d920563ff6468ee4d1850b7d9.webp" tvg-id="65861" , TV9 Gujarati
+https://mix.drmlive.net/mix/xiaomi-65861.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/ada7a3081561dc66ecb371bb9750fd70.webp" tvg-id="65859" , TV9 Telugu
+https://mix.drmlive.net/mix/xiaomi-65859.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/00022a27070289d2e9352be0f123a12f.webp" tvg-id="65860" , TV9 Kannada
+https://mix.drmlive.net/mix/xiaomi-65860.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/266fef31fe3bcf7b97a09be3f9cf63ef.webp" tvg-id="65858" , TV9 Marathi
+https://mix.drmlive.net/mix/xiaomi-65858.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/bb3f59d69c892d3b92550242c3c0e15c.webp" tvg-id="65857" , TV9 Bangla
+https://mix.drmlive.net/mix/xiaomi-65857.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/cd665c9fc803309fdd21d7453fdbbff5.webp" tvg-id="66153" , News18 Gujarati
+https://mix.drmlive.net/mix/xiaomi-66153.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/ced3a45b9e8bc2f4a46ed49511072b7e.webp" tvg-id="66157" , News18 Bangla
+https://mix.drmlive.net/mix/xiaomi-66157.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9620145f84a4697377a2c386fa757dd1.webp" tvg-id="66156" , News18 TamilNadu
+https://mix.drmlive.net/mix/xiaomi-66156.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/6dc1a72c1e537d724e2b577dd30296be.webp" tvg-id="66154" , News 18 UP Uttarakhand
+https://mix.drmlive.net/mix/xiaomi-66154.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/80e24b5b9e60e7e2453b3c74d207efef.webp" tvg-id="66155" , News 18 MP Chhattisgarh
+https://mix.drmlive.net/mix/xiaomi-66155.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b91d5c4fd39220acd24b3d512a4a6b38.webp" tvg-id="66274" , NDTV Marathi
+https://mix.drmlive.net/mix/xiaomi-66274.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/21c592ea4546f89bd9dfa8ff5a98744a.webp" tvg-id="66271" , SaamTv
+https://mix.drmlive.net/mix/xiaomi-66271.m3u8
+#EXTINF:-1 group-title="Xiaomitv News" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b2e50a39e587d08aa7d43a74ce2b478d.webp" tvg-id="66272" , IndiaTV Yoga
+https://mix.drmlive.net/mix/xiaomi-66272.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/fbfef5ed6131d1f3ed8acb18db26fa02.webp" tvg-id="65867" , India TV
+https://mix.drmlive.net/mix/xiaomi-65867.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/fac18b7f33d65ed2ce95ef6a8f4b6de0.webp" tvg-id="65872" , NDTV India
+https://mix.drmlive.net/mix/xiaomi-65872.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/de6fe3696f0afe4cb00e51e3be4948bd.webp" tvg-id="66406" , Zee Cine Classic
+https://mix.drmlive.net/mix/xiaomi-66406.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/0661ee7967b98a29a3042b589ac4156e.webp" tvg-id="65868" , India TV Speed News
+https://mix.drmlive.net/mix/xiaomi-65868.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/a8aef8ed7a501268a9ff2f5272dc2f49.webp" tvg-id="65869" , India TV Aap ki Adalat
+https://mix.drmlive.net/mix/xiaomi-65869.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/fa1260388fa87dee3b13bbc8db224720.webp" tvg-id="66407" ,  Zee Dil Se
+https://mix.drmlive.net/mix/xiaomi-66407.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/1da6f1c1496682ae5690b9f578fab7ad.webp" tvg-id="66408" , Zee South flix
+https://mix.drmlive.net/mix/xiaomi-66408.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/3d0dbfd26c9982bd2cc54aac362b5093.webp" tvg-id="66405" , ZEE Horror Nights
+https://mix.drmlive.net/mix/xiaomi-66405.m3u8
+#EXTINF:-1 group-title="Xiaomitv Unknown" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/4e496c6518d3936f5380dd400acf68b3.webp" tvg-id="66404" , ZeeComedyNation
+https://mix.drmlive.net/mix/xiaomi-66404.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/2f2f387f4526e02c4e0cdafe7dd3b164.webp" tvg-id="66452" , NH BollyGold
+https://mix.drmlive.net/mix/xiaomi-66452.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/377a3f6e0821c8a6e5275320ddb37623.webp" tvg-id="66450" , NH BollyFlix
+https://mix.drmlive.net/mix/xiaomi-66450.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d447129d75a477117feeab20dc3962dd.webp" tvg-id="66509" , Eros Universe Bollywood Cinema
+https://mix.drmlive.net/mix/xiaomi-66509.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/182d1bd5aaa5a25d5e8778856518752d.webp" tvg-id="66510" , Eros Universe Entertainment
+https://mix.drmlive.net/mix/xiaomi-66510.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/51ec76266e4549649942179a5a9cb13e.webp" tvg-id="66520" , Pitaara TV
+https://mix.drmlive.net/mix/xiaomi-66520.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/7b9693fa20482cb9c60a93e75c8f4d22.webp" tvg-id="66460" , Runn Thrillers
+https://mix.drmlive.net/mix/xiaomi-66460.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b4439e80fe294fea7c7f24cd25dba5b3.webp" tvg-id="66451" , Superfine Hindi
+https://mix.drmlive.net/mix/xiaomi-66451.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/1c53383fce4e02f577cc88814e6eea8e.webp" tvg-id="66552" , All Time Movies
+https://mix.drmlive.net/mix/xiaomi-66552.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/262e58f07180b4c2584f0da29e6eedd9.webp" tvg-id="66582" , Superfine Tamil
+https://mix.drmlive.net/mix/xiaomi-66582.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/a5ce19c68735e64af3fc2d6b4057de99.webp" tvg-id="66515" , Shemaroo Bollywood
+https://mix.drmlive.net/mix/xiaomi-66515.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d232235766cdd32ee2f0e204a0391c01.webp" tvg-id="65945" , BEST-THRILLER-TV
+https://mix.drmlive.net/mix/xiaomi-65945.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/92cdbe04d767d0026f5d41c2d7a2d83a.webp" tvg-id="65944" , BEST-DRAMA-TV
+https://mix.drmlive.net/mix/xiaomi-65944.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/0f01c81b8a96d3bca138a79e17c08320.webp" tvg-id="65942" , BEST-ACTION-TV
+https://mix.drmlive.net/mix/xiaomi-65942.m3u8
+#EXTINF:-1 group-title="Xiaomitv Movies" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/673c24e8895a61a8bc1b66e43c696d87.webp" tvg-id="65909" , LOL-TV-ENG
+https://mix.drmlive.net/mix/xiaomi-65909.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/fe953bed31a21958855be23ef8ec5cfd.webp" tvg-id="66623" , PTC News
+https://mix.drmlive.net/mix/xiaomi-66623.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/fa958fa1a6ad7366779adcc6a98169e0.webp" tvg-id="66583" , Mahua Khabar
+https://mix.drmlive.net/mix/xiaomi-66583.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9deb1222ec9bce839ea68c76b3671d64.webp" tvg-id="66496" , News Nation
+https://mix.drmlive.net/mix/xiaomi-66496.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/7cddfe22e240bac6e05dfbd0c21a36de.webp" tvg-id="66497" , News State UP/UK
+https://mix.drmlive.net/mix/xiaomi-66497.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9365682c030d65728dd52586e6c2f11e.webp" tvg-id="66498" , News State Bihar/JH
+https://mix.drmlive.net/mix/xiaomi-66498.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f7fd830e2bff0f40e5756365d20a4737.webp" tvg-id="66499" , News State MP/CG
+https://mix.drmlive.net/mix/xiaomi-66499.m3u8
+#EXTINF:-1 group-title="Xiaomitv News & Opinion" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b4ac79e8781a812aeded26abab54d83c.webp" tvg-id="66500" , News State Punjab/HR
+https://mix.drmlive.net/mix/xiaomi-66500.m3u8
+#EXTINF:-1 group-title="Xiaomitv Talk" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/7cf21c89076e32174ab32accf02ec98a.webp" tvg-id="66273" , IndiaTV AapkiAdalat
+https://mix.drmlive.net/mix/xiaomi-66273.m3u8
+#EXTINF:-1 group-title="Xiaomitv Documentary" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9676b2409fdcea101148bf8f004be176.webp" tvg-id="66354" , Bloomberg Originals
+https://mix.drmlive.net/mix/xiaomi-66354.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b30a836863088c43bf0d984960ccbe8d.webp" tvg-id="66622" , PTC Music
+https://mix.drmlive.net/mix/xiaomi-66622.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/70ca810242022c368e79836654938a9a.webp" tvg-id="66519" , Shemaroo Filmigaane
+https://mix.drmlive.net/mix/xiaomi-66519.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/98486fe14a26aa78e74f862dccffdd4a.webp" tvg-id="66470" , Now Rock
+https://mix.drmlive.net/mix/xiaomi-66470.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/37ed580606da3c5d95de16d8b4890bdc.webp" tvg-id="66467" , Concerto
+https://mix.drmlive.net/mix/xiaomi-66467.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f7593f525f21b3ba3b492a4cd52a0f71.webp" tvg-id="66455" , NH BollyRaga
+https://mix.drmlive.net/mix/xiaomi-66455.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/8e8a8a92a8fb94fb1e195c254a39c83a.webp" tvg-id="66518" , 9X Jalwa
+https://mix.drmlive.net/mix/xiaomi-66518.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9ea6fdc41509d13432b81f21782f9c19.webp" tvg-id="66516" , 9XM
+https://mix.drmlive.net/mix/xiaomi-66516.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/90a1766f3da350cd562f27e7b08f4739.webp" tvg-id="65838" , YRF Music
+https://mix.drmlive.net/mix/xiaomi-65838.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/a58575c83d5432503652e61ebe308cbb.webp" tvg-id="65835" , Saga-Music
+https://mix.drmlive.net/mix/xiaomi-65835.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/c484aa1771bf6d18fae9edc893393c24.webp" tvg-id="65836" , Saga Music Haryanvi
+https://mix.drmlive.net/mix/xiaomi-65836.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/8cc705185f32cb0df0bdeb11322e8fd0.webp" tvg-id="65663" , TRACE Urban
+https://mix.drmlive.net/mix/xiaomi-65663.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/4a18cfdb1ed5d0691da03343a78e3440.webp" tvg-id="65580" , that's 70s
+https://mix.drmlive.net/mix/xiaomi-65580.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/0c7b0097230548e179d2d519e6f9804b.webp" tvg-id="65581" , that's 80s
+https://mix.drmlive.net/mix/xiaomi-65581.m3u8
+#EXTINF:-1 group-title="Xiaomitv Music" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/5f51712ec8ce45471c495a0754b77af9.webp" tvg-id="66329" , Sikh Ratnavali
+https://mix.drmlive.net/mix/xiaomi-66329.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/1b0196feb83ef0ff8380d59b14596c77.webp" tvg-id="66624" , PTC Punjabi
+https://mix.drmlive.net/mix/xiaomi-66624.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/0777ba149e1624dd2ff26dcd1f218bf9.webp" tvg-id="66625" , PTC Punjabi Gold
+https://mix.drmlive.net/mix/xiaomi-66625.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/a6775acfe718d4a7d21b91c30708b890.webp" tvg-id="66588" , Alright TV
+https://mix.drmlive.net/mix/xiaomi-66588.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/32a2067ecdc7f1b5a5e0ed7aa928e798.webp" tvg-id="66466" , rialto_RCM
+https://mix.drmlive.net/mix/xiaomi-66466.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/62cb7c2dd5aad7c9d11e307c742152e2.webp" tvg-id="66456" , Pocket Films
+https://mix.drmlive.net/mix/xiaomi-66456.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/911ffa2f4b4fb039141e97b4785b843d.webp" tvg-id="66386" , Imagine PlayWorld
+https://mix.drmlive.net/mix/xiaomi-66386.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/9f3baee971cd0675c657d5f1ea314709.webp" tvg-id="66396" , Cine Jomjomat
+https://mix.drmlive.net/mix/xiaomi-66396.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/0fe996fc04ab6064ce91c594652ea194.webp" tvg-id="66431" , Swastik Stories
+https://mix.drmlive.net/mix/xiaomi-66431.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/9dc1c9e390f1f8fe1fc568275322dbf6.webp" tvg-id="66394" , Lallantop
+https://mix.drmlive.net/mix/xiaomi-66394.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/db6dca6a590ff4a23383f0587d5540b4.webp" tvg-id="65866" , MANGOTV
+https://mix.drmlive.net/mix/xiaomi-65866.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/b1bb5317d8345809ee4bc093a4209c4b.webp" tvg-id="65586" , Action Hollywood Movies
+https://mix.drmlive.net/mix/xiaomi-65586.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/cc3640ffd036d4879390e281fa792cd4.webp" tvg-id="65585" , Pet Club TV
+https://mix.drmlive.net/mix/xiaomi-65585.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/0f182184875531e48944bf32edc487e7.webp" tvg-id="65920" , LOVE 2 HATE
+https://mix.drmlive.net/mix/xiaomi-65920.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/18b9e3c74c0721afdecbcedf981d4461.webp" tvg-id="66581" , Mahua Play
+https://mix.drmlive.net/mix/xiaomi-66581.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/7eba108ad0bf1d58dd8d9ada566fd966.webp" tvg-id="66579" , Kutingg
+https://mix.drmlive.net/mix/xiaomi-66579.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/ef4caae60f878f0390eeaa747e1c3887.webp" tvg-id="66576" , Jallosh
+https://mix.drmlive.net/mix/xiaomi-66576.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f7198a5d5701f75a1168dfdf26536e87.webp" tvg-id="66547" , Nosey Escalandos
+https://mix.drmlive.net/mix/xiaomi-66547.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/11e3f814c0e7edd1ef8333084857a9cc.webp" tvg-id="66478" , Dice Media
+https://mix.drmlive.net/mix/xiaomi-66478.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/a9bc97d11bc3c77c48b54097c3dd634e.webp" tvg-id="66480" , Filter Copy
+https://mix.drmlive.net/mix/xiaomi-66480.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/1853a5590778d460c09ff0c58e1df5f7.webp" tvg-id="66517" , Pitaara Comedy
+https://mix.drmlive.net/mix/xiaomi-66517.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/20b3da0f650e0933d574e58a65567214.webp" tvg-id="65834" , Ghaint Punjab
+https://mix.drmlive.net/mix/xiaomi-65834.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/29d4339bea88cf2efa293e44b88cb73a.webp" tvg-id="65761" , YoungHollywood
+https://mix.drmlive.net/mix/xiaomi-65761.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/5887ebe9563cd131ff1e64bced879777.webp" tvg-id="65639" , SKWAD
+https://mix.drmlive.net/mix/xiaomi-65639.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d1290ad5ca1d3391d581a4236352e8e7.webp" tvg-id="66487" , LooLoo Kids
+https://mix.drmlive.net/mix/xiaomi-66487.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/ac923402ba8c3bfcaffb1157d49c2cb2.webp" tvg-id="66453" , Green Gold TV
+https://mix.drmlive.net/mix/xiaomi-66453.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/ede4d624b043921413ef96fa8600c218.webp" tvg-id="66471" , Kartoon Channel
+https://mix.drmlive.net/mix/xiaomi-66471.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/b7e4a71270fc1da7df9cb77b64c749ea.webp" tvg-id="66200" , Mr Bean UK
+https://mix.drmlive.net/mix/xiaomi-66200.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/4b4e62b8667b2356181fcb2c423dc21f.webp" tvg-id="65642" , Toon Goggles
+https://mix.drmlive.net/mix/xiaomi-65642.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/d687b68e840dd72c5ff257f2e41df221.webp" tvg-id="65599" , PocketWatch
+https://mix.drmlive.net/mix/xiaomi-65599.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/38131633d6bd62360eda7a53c0031de0.webp" tvg-id="65594" , Ryan and Friends
+https://mix.drmlive.net/mix/xiaomi-65594.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/eb7d345dc8ce731d7f9c5f45473fcecd.webp" tvg-id="65643" , TG Junior
+https://mix.drmlive.net/mix/xiaomi-65643.m3u8
+#EXTINF:-1 group-title="Xiaomitv KIDS" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/4be15a55938955fb06b822acfc979d8a.webp" tvg-id="65646" , Eddie's Wonderland
+https://mix.drmlive.net/mix/xiaomi-65646.m3u8
+#EXTINF:-1 group-title="Xiaomitv Streaming" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d34701a926b11a71068e2141daf8af59.webp" tvg-id="65911" , BANG-BANG-TV-ENG
+https://mix.drmlive.net/mix/xiaomi-65911.m3u8
+#EXTINF:-1 group-title="Xiaomitv Streaming" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f0bc27857028a6531e33117e55213105.webp" tvg-id="65929" , HERITAGE-TOURISM-TV-ENG
+https://mix.drmlive.net/mix/xiaomi-65929.m3u8
+#EXTINF:-1 group-title="Xiaomitv Streaming" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/2a90d4acc27bebe20217a0f6f0668baa.webp" tvg-id="65918" , HERITAGETV
+https://mix.drmlive.net/mix/xiaomi-65918.m3u8
+#EXTINF:-1 group-title="Xiaomitv Streaming" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/cda49ca3b2f61cad6c9502593dc000b2.webp" tvg-id="65916" , 4K TRAVEL
+https://mix.drmlive.net/mix/xiaomi-65916.m3u8
+#EXTINF:-1 group-title="Xiaomitv Feature Film" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/cb255f216f88550c4bb453d544719cf3.webp" tvg-id="65820" , Charlie - Silent Movies
+https://mix.drmlive.net/mix/xiaomi-65820.m3u8
+#EXTINF:-1 group-title="Xiaomitv Lifestyle" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/19b1f835696dd1d4b773255bda275bba.webp" tvg-id="66524" , Outdoor Channel
+https://mix.drmlive.net/mix/xiaomi-66524.m3u8
+#EXTINF:-1 group-title="Xiaomitv Lifestyle" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/54869a2e42f9a781abad0604d1901170.webp" tvg-id="65570" , Fashion TV
+https://mix.drmlive.net/mix/xiaomi-65570.m3u8
+#EXTINF:-1 group-title="Xiaomitv Lifestyle" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/10007/0/c3ebeec0e34b081107fc4d03e0d51cab.webp" tvg-id="65650" , Cooking Panda Linear Channel
+https://mix.drmlive.net/mix/xiaomi-65650.m3u8
+#EXTINF:-1 group-title="Xiaomitv General Variety" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/e4cbc74fad55b67f391271bed7388cfc.webp" tvg-id="65670" , Hungry
+https://mix.drmlive.net/mix/xiaomi-65670.m3u8
+#EXTINF:-1 group-title="Xiaomitv General Variety" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/7553509ff5f45c27e46244dc141aa13a.webp" tvg-id="65546" , Gusto TV
+https://mix.drmlive.net/mix/xiaomi-65546.m3u8
+#EXTINF:-1 group-title="Xiaomitv Entertainment, Travel" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/64abed2e901120675d5c716aef18246d.webp" tvg-id="65940" , ESCAPE-TV
+https://mix.drmlive.net/mix/xiaomi-65940.m3u8
+#EXTINF:-1 group-title="Xiaomitv Comedy Variety" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/f9ae79e6efe2aa9980a32f15e5b8ab6c.webp" tvg-id="65855" , Whoa! That was Wild!
+https://mix.drmlive.net/mix/xiaomi-65855.m3u8
+#EXTINF:-1 group-title="Xiaomitv Reality" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/711060df09d39ba46589740dbe89c9bc.webp" tvg-id="66549" , Nosey
+https://mix.drmlive.net/mix/xiaomi-66549.m3u8
+#EXTINF:-1 group-title="Xiaomitv Reality" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/bcb09f7e6bc0f94f35f04c5218cdbc31.webp" tvg-id="66548" , Judge Nosey
+https://mix.drmlive.net/mix/xiaomi-66548.m3u8
+#EXTINF:-1 group-title="Xiaomitv Instructions" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/060b01fc03d605b742827b565c23a2e7.webp" tvg-id="65544" , More-U
+https://mix.drmlive.net/mix/xiaomi-65544.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/4c783ee43a504f2faf0d67482b92f683.webp" tvg-id="66585" , PickleBall
+https://mix.drmlive.net/mix/xiaomi-66585.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/e4a8cd06403b68ed9c129b293b957fc2.webp" tvg-id="66433" , Inter24/7
+https://mix.drmlive.net/mix/xiaomi-66433.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/2be1ada973cbcca175ea777c1ec4def5.webp" tvg-id="66556" , Tennis Plus
+https://mix.drmlive.net/mix/xiaomi-66556.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/563124a65967cb8b0955ee52550ff059.webp" tvg-id="66523" , Amuzi Sports
+https://mix.drmlive.net/mix/xiaomi-66523.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/a4b2adb27ee26a307a155d21af52f5e1.webp" tvg-id="65766" , SportsGrid
+https://mix.drmlive.net/mix/xiaomi-65766.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/66ce8d44ed02c1079adfcc0c772cb4b9.webp" tvg-id="65850" , Power Nation
+https://mix.drmlive.net/mix/xiaomi-65850.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/3cab9efd52c15a5a30e83cf18f6c19ed.webp" tvg-id="65856" , WPT
+https://mix.drmlive.net/mix/xiaomi-65856.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/ab6181fd1961d8ef20925fe7e3b49145.webp" tvg-id="66211" , OZ TV
+https://mix.drmlive.net/mix/xiaomi-66211.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/9933d991b55e5c2065697b270b84ef08.webp" tvg-id="66131" , SURFER
+https://mix.drmlive.net/mix/xiaomi-66131.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/96f265eafeb6f3d8705dc45f6056fc9c.webp" tvg-id="65579" , UNBEATEN SPORTS CHANNEL
+https://mix.drmlive.net/mix/xiaomi-65579.m3u8
+#EXTINF:-1 group-title="Xiaomitv Sports Event" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/5f0af4ab2aeec4a72337cdd4a7c89d66.webp" tvg-id="66349" , FIFA+
+https://mix.drmlive.net/mix/xiaomi-66349.m3u8
+#EXTINF:-1 group-title="Xiaomitv Adventure" tvg-logo="https://global-fds-img.cdn.pandora.xiaomi.com/mitv/10007/0/d85f769ba121d5eb3e73c064f7c82825.webp" tvg-id="65829" , Outdoor Action
+https://mix.drmlive.net/mix/xiaomi-65829.m3u8
+#EXTINF:-1 group-title="Xiaomitv Kids, Cartoons" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/1bc6c7bfe1bf1ff616fb8c43f9f572dc.webp" tvg-id="66391" , CARTOON-TV-POR
+https://mix.drmlive.net/mix/xiaomi-66391.m3u8
+#EXTINF:-1 group-title="Xiaomitv Children’s Programming" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/f4d82425df9059d25e030dc40b7d936d.webp" tvg-id="66432" , Kids TV
+https://mix.drmlive.net/mix/xiaomi-66432.m3u8
+#EXTINF:-1 group-title="Xiaomitv Cartoons" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/795a9dc529a13d8325e2f546362fb857.webp" tvg-id="65921" , CARTOON TV CLASSIC
+https://mix.drmlive.net/mix/xiaomi-65921.m3u8
+#EXTINF:-1 group-title="Xiaomitv Devotional" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/d02c294a636c55d0427e2a0d989ef896.webp" tvg-id="66522" , Divya Bhajan
+https://mix.drmlive.net/mix/xiaomi-66522.m3u8
+#EXTINF:-1 group-title="Xiaomitv Devotional" tvg-logo="https://cdn.alsgp0.fds.api.mi-img.com/mitv/tv_plus/channel/0/cfb1383746b603dd649ebef5a07a4c73.webp" tvg-id="66521" , Divya TV
+https://mix.drmlive.net/mix/xiaomi-66521.m3u8
 
